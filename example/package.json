@@ -1,0 +1,24 @@
+{
+  "name": "hono-typegen-example",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.17.1",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typegen": "hono-typegen honox --project . --routes app/routes --out .hono/types",
+    "typecheck": "pnpm run typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "hono": "4.12.9",
+    "hono-typegen": "workspace:*",
+    "honox": "0.1.55"
+  },
+  "devDependencies": {
+    "@hono/node-server": "1.19.11",
+    "@hono/vite-build": "1.10.1",
+    "@hono/vite-dev-server": "0.25.1",
+    "typescript": "^5.9.2",
+    "vite": "8.0.2"
+  }
+}

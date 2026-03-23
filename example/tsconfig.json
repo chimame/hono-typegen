@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+    "rootDirs": [
+      ".",
+      "./.hono/types"
+    ]
+  },
+  "include": [
+    "app",
+    ".hono/types"
+  ]
+}

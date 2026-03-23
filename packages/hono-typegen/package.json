@@ -1,0 +1,44 @@
+{
+  "name": "hono-typegen",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Route type generation for Hono and HonoX",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepare": "pnpm run build",
+    "build": "node ../../scripts/prepare-package-build.mjs && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest --run",
+    "test:watch": "vitest"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./honox": {
+      "types": "./dist/honox.d.ts",
+      "default": "./dist/honox.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "hono-typegen": "./dist/cli.js"
+  },
+  "packageManager": "pnpm@10.17.1",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "hono": ">=4",
+    "honox": ">=0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "typescript": "^5.9.2",
+    "vitest": "^4.1.0"
+  }
+}

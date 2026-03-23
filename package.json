@@ -1,0 +1,10 @@
+{
+  "name": "hono-typegen-workspace",
+  "private": true,
+  "packageManager": "pnpm@10.17.1",
+  "scripts": {
+    "build": "pnpm --filter hono-typegen build && pnpm --filter hono-typegen-example build",
+    "typecheck": "pnpm --filter hono-typegen typecheck && pnpm --filter hono-typegen-example typecheck",
+    "test": "pnpm --filter hono-typegen test"
+  }
+}
